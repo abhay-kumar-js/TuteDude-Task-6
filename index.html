@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhay Kumar Task 6 | Flexbox</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="login-wrapper">
+      <div class="split-container">
+        <div class="left-side-container">
+          <div class="image-wrapper">
+            <picture>
+              <source
+                srcset="
+                  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7PDpxrRn_EvX1KwMiCmK40XfxKQhzldMLHYT9VOKrEA&s=10
+                "
+                type="image/jpeg"
+              />
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7PDpxrRn_EvX1KwMiCmK40XfxKQhzldMLHYT9VOKrEA&s=10"
+                alt="login image"
+              />
+            </picture>
+          </div>
+        </div>
+
+        <div class="right-side-container">
+          <div class="content-wrapper">
+            <div class="login-headings">
+              <h2 class="login-heading">
+                Abhay Kumar | <span id="tutedude">TuteDude!</span>
+              </h2>
+              <h4 class="login-sub-heading">
+                TudeDude is a Best Platform to learn!
+              </h4>
+            </div>
+
+            <div class="login-inputs">
+              <div class="input-field email-input">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="Example@gmail.com"
+                />
+              </div>
+
+              <div class="input-field password-input">
+                <label for="password">Password</label>
+                <input
+                  type="password"
+                  name="password"
+                  id="password"
+                  placeholder="Password"
+                />
+              </div>
+            </div>
+
+            <div class="login-cta-btn">
+              <div class="cta-child forgot-pass-btn">
+                <a href="#">Forgot Password</a>
+              </div>
+
+              <div class="cta-child login-btn">
+                <a href="#">Login</a>
+              </div>
+
+              <div class="cta-child login-reg-btn">
+                <span>Not a member? <a href="#">Register Now</a></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
